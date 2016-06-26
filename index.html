@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quote Box</title>
+  <style>
+    body { background: #f0f2f5; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; }
+    .quote { max-width: 500px; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: relative; }
+    .quote::before { content: 'Open Quote'; font-size: 4em; color: #3498db; position: absolute; top: -20px; left: 20px; }
+    .quote::after { content: 'Close Quote'; font-size: 4em; color: #3498db; position: absolute; bottom: -40px; right: 20px; }
+  </style>
+</head>
+<body>
+  <div class="quote">
+    <p><em>"The best way to predict the future is to code it."</em></p>
+    <p style="text-align:right;">— Lateef Sonibare</p>
+  </div>
+</body>
+</html>
